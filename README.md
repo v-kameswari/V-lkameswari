@@ -22,7 +22,6 @@ Python | C | Java | TensorFlow | Keras | Flask | AWS | SQL | Git | VS Code
 ## 📂 Projects
 | Project | Tech Stack | Description |
 |---------|------------|-------------|
-| [AI Chatbot Developer](#) | TensorFlow, Flask, SQLite | Deep learning chatbot with real-time chat UI and intent classification |
 | [Crop & Fertilizer Recommendation System](#) | ML, Python, Streamlit | AI tool for agriculture with recommendations for farmers |
 
 ---
